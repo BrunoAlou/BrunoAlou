@@ -66,6 +66,7 @@ Aplicação web com painel autenticado, pensada para uso diário. Acompanha o st
  
 ### 🔹 [Nietzsche no Cerrado](https://nietzschenocerrado.com)
 [![Site](https://img.shields.io/badge/Nietzsche_no_Cerrado-111111?style=for-the-badge&logo=cloudflare&logoColor=F38020)](https://nietzschenocerrado.com)
+
 Site institucional estático publicado no Cloudflare Pages, com notícias, membros e banners do grupo de estudos.
  
 `Web estático` · `Cloudflare Pages`
