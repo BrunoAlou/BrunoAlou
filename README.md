@@ -1,7 +1,11 @@
+<div align="center">
+ 
 [![pt-br](https://img.shields.io/badge/lang-pt--br-green.svg)](https://github.com/BrunoAlou/BrunoAlou/blob/master/README.md)
 [![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/BrunoAlou/BrunoAlou/blob/master/README.en.md)
 [![es](https://img.shields.io/badge/lang-es-yellow.svg)](https://github.com/BrunoAlou/BrunoAlou/blob/master/README.es.md)
-
+ 
+</div>
+ 
 <div align="center">
  
 # Bruno Alves Lourenço
@@ -19,7 +23,6 @@
 ![Visitas](https://komarev.com/ghpvc/?username=BrunoAlou&style=flat-square&color=blueviolet&label=visitas)
 ![Seguidores](https://img.shields.io/github/followers/BrunoAlou?style=flat-square&logo=github&label=seguidores)
  
-[🇧🇷 Português](README.md) · [🇺🇸 English](README.en.md) · [🇪🇸 Español](README.es.md)
  
 </div>
  
