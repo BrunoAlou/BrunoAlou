@@ -16,9 +16,8 @@
  
 <br>
  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USUARIO)
-[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU-EMAIL@exemplo.com)
-[![Site](https://img.shields.io/badge/Nietzsche_no_Cerrado-111111?style=for-the-badge&logo=cloudflare&logoColor=F38020)](https://nietzschenocerrado.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/brunoalou/en/)
+[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bruunieng@gmail.com)
  
 ![Visitas](https://komarev.com/ghpvc/?username=BrunoAlou&style=flat-square&color=blueviolet&label=visitas)
 ![Seguidores](https://img.shields.io/github/followers/BrunoAlou?style=flat-square&logo=github&label=seguidores)
@@ -66,6 +65,7 @@ Aplicação web com painel autenticado, pensada para uso diário. Acompanha o st
   <td width="50%" valign="top">
  
 ### 🔹 [Nietzsche no Cerrado](https://nietzschenocerrado.com)
+[![Site](https://img.shields.io/badge/Nietzsche_no_Cerrado-111111?style=for-the-badge&logo=cloudflare&logoColor=F38020)](https://nietzschenocerrado.com)
 Site institucional estático publicado no Cloudflare Pages, com notícias, membros e banners do grupo de estudos.
  
 `Web estático` · `Cloudflare Pages`
